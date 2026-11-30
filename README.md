@@ -1,7 +1,8 @@
 # Addon Weight (WoW Forever)
 
 Shows how heavy each of your other addons is, so you can find the one that costs you frames, memory
-or loading time. For the WoW Forever client (interface 16001). `/weight` opens the window.
+or loading time. For the WoW Forever client (interface 16001; the TOC also lists 16002 and 16100 for
+the next patches). `/weight` opens the window.
 
 ## The window
 
